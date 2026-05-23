@@ -1,0 +1,190 @@
+$date
+	Mon Dec 22 17:41:18 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb $end
+$var wire 1 ! moving_up $end
+$var wire 1 " moving_down $end
+$var wire 1 # idle $end
+$var wire 1 $ door_open $end
+$var wire 2 % current_floor [1:0] $end
+$var reg 1 & clk $end
+$var reg 1 ' request $end
+$var reg 1 ( reset $end
+$var reg 2 ) target_floor [1:0] $end
+$scope module dut $end
+$var wire 1 & clk $end
+$var wire 1 ' request $end
+$var wire 1 ( reset $end
+$var wire 2 * target_floor [1:0] $end
+$var parameter 2 + IDLE $end
+$var parameter 2 , MOVE_DOWN $end
+$var parameter 2 - MOVE_UP $end
+$var reg 2 . current_floor [1:0] $end
+$var reg 1 $ door_open $end
+$var reg 1 # idle $end
+$var reg 1 " moving_down $end
+$var reg 1 ! moving_up $end
+$var reg 2 / next_state [1:0] $end
+$var reg 2 0 state [1:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b1 -
+b10 ,
+b0 +
+$end
+#0
+$dumpvars
+b0 0
+b0 /
+b0 .
+b0 *
+b0 )
+1(
+0'
+0&
+b0 %
+1$
+1#
+0"
+0!
+$end
+#5
+1&
+#10
+0&
+0(
+#15
+1&
+#20
+b1 /
+0&
+b11 )
+b11 *
+1'
+#25
+1!
+0$
+0#
+b1 0
+1&
+#30
+0&
+0'
+#35
+b1 %
+b1 .
+1&
+#40
+0&
+#45
+b10 %
+b10 .
+1&
+#50
+0&
+#55
+b0 /
+b11 %
+b11 .
+1&
+#60
+0&
+#65
+1$
+1#
+0!
+b0 0
+1&
+#70
+0&
+#75
+1&
+#80
+0&
+#85
+1&
+#90
+0&
+#95
+1&
+#100
+0&
+#105
+1&
+#110
+0&
+#115
+1&
+#120
+b10 /
+0&
+b1 )
+b1 *
+1'
+#125
+1"
+0$
+0#
+b10 0
+1&
+#130
+0&
+0'
+#135
+b10 %
+b10 .
+1&
+#140
+0&
+#145
+b0 /
+b1 %
+b1 .
+1&
+#150
+0&
+#155
+1$
+1#
+0"
+b0 0
+1&
+#160
+0&
+#165
+1&
+#170
+0&
+#175
+1&
+#180
+0&
+#185
+1&
+#190
+0&
+#195
+1&
+#200
+0&
+#205
+1&
+#210
+0&
+#215
+1&
+#220
+0&
+#225
+1&
+#230
+0&
